@@ -1,6 +1,6 @@
 [package]
 name = "tpl-token-2022"
-version = "10.0.0"
+version = "1.0.0"
 description = "Trezoa Program Library Token 2022"
 documentation = "https://docs.rs/tpl-token-2022"
 readme = "README.md"

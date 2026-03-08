@@ -1,0 +1,30 @@
+[package]
+name = "tpl-elgamal-registry-interface"
+version = "0.1.0"
+description = "TPL ElGamal Registry Interface"
+authors = { workspace = true }
+repository = { workspace = true }
+homepage = { workspace = true }
+license = { workspace = true }
+edition = { workspace = true }
+
+[dependencies]
+bytemuck = { version = "1.25.0", features = ["derive"] }
+trezoa-instruction = "3.0.0"
+trezoa-program-error = "3.0.0"
+trezoa-pubkey = { version = "4.0.0", features = ["curve25519"] }
+trezoa-sdk-ids = "3.1.0"
+trezoa-zk-sdk = "4.0.0"
+tpl-token-confidential-transfer-proof-extraction = { version = "0.5.0", path = "../proof-extraction" }
+
+[lib]
+crate-type = ["lib"]
+
+[package.metadata.docs.rs]
+targets = ["x86_64-unknown-linux-gnu"]
+
+[package.metadata.trezoa]
+program-id = "regVYJW7tcT8zipN5YiBvHsvR5jXW1uLFxaHSbugABg"
+
+[lints]
+workspace = true

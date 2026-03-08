@@ -1,0 +1,21 @@
+[package]
+name = "tpl-transfer-hook-example-success"
+version = "1.0.0"
+description = "Trezoa Program Library Transfer Hook Example: Success"
+authors = ["Trezoa-team Maintainers <maintainers@trzledger.org>"]
+repository = "https://github.com/trzledgerfoundation/trezoa-program-library"
+license = "Apache-2.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+trezoa-account-info = "2.2.1"
+trezoa-program-entrypoint = "2.2.1"
+trezoa-program-error = "2.2.1"
+trezoa-pubkey = "2.2.1"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[package.metadata.docs.rs]
+targets = ["x86_64-unknown-linux-gnu"]

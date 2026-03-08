@@ -1,0 +1,65 @@
+[package]
+name = "tpl-token-cli"
+version = "5.5.0"
+description = "TPL-Token Command-line Utility"
+documentation = "https://docs.rs/tpl-token-cli"
+readme = "README.md"
+authors = { workspace = true }
+repository = { workspace = true }
+homepage = { workspace = true }
+license = { workspace = true }
+edition = { workspace = true }
+
+[build-dependencies]
+walkdir = "2"
+
+[dependencies]
+base64 = "0.22.1"
+clap = "3.2.23"
+console = "0.16.2"
+futures = "0.3"
+serde = "1.0.219"
+serde_derive = "1.0.103"
+serde_json = "1.0.149"
+trezoa-account-decoder = "3.0.0"
+trezoa-clap-v3-utils = { version = "3.1.0", features = ["trezoa-unstable-api"] }
+trezoa-cli-config = { version = "3.1.0", features = ["trezoa-unstable-api"] }
+trezoa-cli-output = { version = "3.1.0", features = ["trezoa-unstable-api"] }
+trezoa-client = { version = "3.1.0", features = ["trezoa-unstable-api"] }
+trezoa-commitment-config = "3.1.1"
+trezoa-logger = "3.0.0"
+trezoa-remote-wallet = { version = "3.1.0", features = ["trezoa-unstable-api"] }
+trezoa-sdk = "3.0.0"
+trezoa-system-interface = "3.0.0"
+trezoa-transaction-status = "3.0.0"
+tpl-associated-token-account-interface = { version = "2.0.0" }
+tpl-pod = { version = "0.7.2" }
+tpl-token-interface = "2.0.0"
+tpl-token-2022-interface = { version = "2.0.0", path = "../../interface" }
+tpl-token-2022 = { version = "10.0.0", path = "../../program", features = ["no-entrypoint"] }
+tpl-token-client = { version = "0.18.0", path = "../rust-legacy" }
+tpl-token-confidential-transfer-proof-generation = { version = "0.5.0", path = "../../confidential/proof-generation" }
+tpl-token-metadata-interface = { version = "0.8.0" }
+tpl-token-group-interface = { version = "0.7.0" }
+tpl-memo-interface = "2.0.0"
+strum = "0.28"
+strum_macros = "0.28"
+tokio = "1.50"
+
+[dev-dependencies]
+trezoa-nonce = "3.0.0"
+trezoa-sdk-ids = "3.1.0"
+trezoa-test-validator = { version = "3.1.0", features = ["trezoa-unstable-api"] }
+assert_cmd = "2.1.2"
+libtest-mimic = "0.8"
+serial_test = "3.4.0"
+tempfile = "3.26.0"
+
+[[bin]]
+name = "tpl-token"
+path = "src/main.rs"
+
+[[test]]
+name = "command"
+path = "tests/command.rs"
+harness = false

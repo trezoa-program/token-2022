@@ -1,0 +1,43 @@
+[package]
+name = "tpl-elgamal-registry"
+version = "0.4.0"
+description = "TPL ElGamal Registry Program"
+authors = { workspace = true }
+repository = { workspace = true }
+homepage = { workspace = true }
+license = { workspace = true }
+edition = { workspace = true }
+
+[features]
+no-entrypoint = []
+
+[dependencies]
+bytemuck = { version = "1.25.0", features = ["derive"] }
+trezoa-account-info = "3.1.0"
+trezoa-cpi = "3.1.0"
+trezoa-instruction = "3.0.0"
+trezoa-msg = "3.1.0"
+trezoa-program-entrypoint = "3.1.1"
+trezoa-program-error = "3.0.0"
+trezoa-pubkey = { version = "4.0.0", features = ["curve25519"] }
+trezoa-rent = "3.0.0"
+trezoa-sdk-ids = "3.1.0"
+trezoa-security-txt = "1.1.2"
+trezoa-system-interface = { version = "3.0.0", features = ["bincode"] }
+trezoa-sysvar = { version = "3.0.0", features = ["bincode"] }
+trezoa-zk-sdk = "4.0.0"
+tpl-elgamal-registry-interface = { version = "0.1.0", path = "../elgamal-registry-interface" }
+tpl-pod = "0.7.2"
+tpl-token-confidential-transfer-proof-extraction = { version = "0.5.0", path = "../proof-extraction" }
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[package.metadata.docs.rs]
+targets = ["x86_64-unknown-linux-gnu"]
+
+[package.metadata.trezoa]
+program-id = "regVYJW7tcT8zipN5YiBvHsvR5jXW1uLFxaHSbugABg"
+
+[lints]
+workspace = true
